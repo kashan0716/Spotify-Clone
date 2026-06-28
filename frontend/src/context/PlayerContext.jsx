@@ -8,7 +8,7 @@ const PlayerContextProvider = (props) => {
   const audioRef = useRef();
   const seekBg = useRef();
   const seekBar = useRef();
-  const url = "http://localhost:5000";
+  const url = "https://spotify-clone-backend-owxs.onrender.com";
 
   const [songsData, setSongsData] = useState([]);
   const [albumsData, setAlbumData] = useState([]);
